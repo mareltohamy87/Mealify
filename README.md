@@ -7,7 +7,7 @@ This project demonstrates professional front-end practices without relying on fr
 ---
 
 ## 🚀 Live Demo
-🔗 (Add your live demo link here if available)
+🔗 (https://mareltohamy87.github.io/Mealify/)
 
 ---
 ## 🖼️ Gallery Preview
