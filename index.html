@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mealify</title>
+    <!-- google fonts Open-sas font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <!-- google fonts Amatic-sc font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- google fonts Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- utilities -->
+    <link rel="stylesheet" href="./css/utilities.css">
+    <!-- animation -->
+    <link rel="stylesheet" href="./css/animation.css">
+    <!-- grid system -->
+    <link rel="stylesheet" href="./css/grid.css">
+    <!-- website logo -->
+    <link rel="icon" href="./imgs/footer/favicon.png">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Media Query -->
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body>
+    <!------- H E A D E R ---------->
+    <header>
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <!-- logo -->
+                <div class="logo">
+                    <a href="#home">
+                        <h1>Mealify</h1>
+                    </a>
+                </div>
+                <!-- nav bar -->
+                <nav class="nav-bar d-sm-none">
+                    <ul class="d-flex gap-30">
+                        <li>
+                            <a class="active" href="#home">Home</a>
+                        </li>
+                        <li>
+                            <a href="#chefs">Chefs</a>
+                        </li>
+                        <li>
+                            <a href="#gallery">Gallery</a>
+                        </li>
+                        <li>
+                            <a href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+                <!-- mode toggle -->
+                <div class="mode-group">
+                    <input type="checkbox" id="mode-toggle" hidden>
+
+                    <label for="mode-toggle" class="label dark">
+                        <i class="fa-solid fa-moon fs-27"></i>
+                    </label>
+
+                    <label for="mode-toggle" class="label light">
+                        <i class="fa-regular fa-sun fs-27"></i>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!------- H E R O   S E C T I O N ------->
+    <section class="hero d-flex justify-content-between align-items-center">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <!--hero content -->
+                <div class="hero-content col-md-5 col-sm-12">
+                    <h2>Enjoy Your Healthy Delicious Food</h2>
+                    <p>
+                        Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque
+                        eum quaerat.
+                    </p>
+                    <!--hero buttons -->
+                    <div class="hero-buttons d-flex align-items-center gap-40">
+                        <a href="#contact" class="solid-btn">Book a Table</a>
+
+                        <a href="https://www.youtube.com/ "
+                            class="youtube-btn d-flex gap-8 justify-content-center align-items-center">
+                            <div class="video-icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                            <span>Watch a Video</span>
+                        </a>
+                    </div>
+                </div>
+                <!--hero image -->
+                <div class="hero-img col-md-5 col-sm-12">
+                    <img src="./imgs/hero-section/hero-img.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------- O U R    C H E F S   S E C T I O N ------->
+    <section id="chefs" class="our-chefs">
+        <div class="container">
+            <div class="chefs-title text-align-center">
+                <h2>CHEFS</h2>
+                <h3>Our <span> Proffesional </span> Chefs</h3>
+            </div>
+            <div class="row">
+                <!-- chefs card 1 -->
+                <div class="chefs-card col-lg-4 col-md-6 col-xsm-12">
+                    <div class="chefs-inner">
+                        <!-- chefs img card 1 -->
+                        <div class="chefs-img">
+                            <img src="./imgs/professional-chefs-section/chefs-1.jpg"
+                                alt="a smilling man wearing a white shirt and red apron above it and obviously he is in a kitchen, his work, making a meal and when you hover on the image a box og social icons appear on the right side of the image showing twitter,facebok .linkedin and instigram icons for contact with restraunt" />
+                        </div>
+                        <ul class="chefs-social-links">
+                            <li>
+                                <a href="https://twitter.com" target="_blank">
+                                    <i class="fa-brands fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://facebook.com" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://linkedin.com" target="_blank">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                            </li>
+
+                        </ul>
+                        <!-- chefs content card 1 -->
+                        <div class="chefs-content text-align-center">
+                            <h3>Walter White</h3>
+                            <span>Master Chef</span>
+                            <p>
+                                Velit aut quia fugit et et.
+                                Dolorum ea voluptate vel tempore tenetur ipsa quae aut.
+                                Ipsum exercitationem iure minima enim corporis et voluptate.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- chefs card 2 -->
+                <div class="chefs-card col-lg-4 col-md-6 col-xsm-12">
+                    <div class="chefs-inner">
+                        <!-- chefs img card 2 -->
+                        <div class="chefs-img">
+                            <img src="./imgs/professional-chefs-section/chefs-2.jpg"
+                                alt="a smilling womman with brown hair is wearing a red shirt and white apron above it and she is in a kitchen, her work, making a cake and she is holding a kitchen tol for making stars shapes of vanilla for topping of the cake when you hover on the image a box og social icons appear on the right side of the image showing twitter,facebok .linkedin and instigram icons for contact with restraunt" />
+                        </div>
+                        <ul class="chefs-social-links">
+                            <li>
+                                <a href="https://twitter.com" target="_blank">
+                                    <i class="fa-brands fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://facebook.com" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://linkedin.com" target="_blank">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                            </li>
+
+                        </ul>
+                        <!-- chefs content card 2 -->
+                        <div class="chefs-content text-align-center">
+                            <h3>Walter White</h3>
+                            <span>Master Chef</span>
+                            <p>
+                                Velit aut quia fugit et et.
+                                Dolorum ea voluptate vel tempore tenetur ipsa quae aut.
+                                Ipsum exercitationem iure minima enim corporis et voluptate.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- chefs card 3 -->
+                <div class="chefs-card col-lg-4 col-md-6 col-xsm-12">
+                    <div class="chefs-inner">
+                        <!-- chefs img card 3 -->
+                        <div class="chefs-img">
+                            <img src="./imgs/professional-chefs-section/chefs-3.jpg"
+                                alt="a modest man wearing a white apron and looks like he is looking at the camera, behind him there is a green trees but the image is lightly blur, and when you hover on the image a box og social icons appear on the right side of the image showing twitter,facebok .linkedin and instigram icons for contact with restraunt" />
+                        </div>
+                        <ul class="chefs-social-links">
+                            <li>
+                                <a href="https://twitter.com" target="_blank">
+                                    <i class="fa-brands fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://facebook.com" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://linkedin.com" target="_blank">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                            </li>
+
+                        </ul>
+                        <!-- chefs content card 3 -->
+                        <div class="chefs-content text-align-center">
+                            <h3>Walter White</h3>
+                            <span>Master Chef</span>
+                            <p>
+                                Velit aut quia fugit et et.
+                                Dolorum ea voluptate vel tempore tenetur ipsa quae aut.
+                                Ipsum exercitationem iure minima enim corporis et voluptate.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------- G A L L E R Y   S E C T I O N ------->
+    <!-- using display flex -->
+
+    <!-- <section id="gallery" class="our-gallery">
+        <div class="container">
+            <div class="gallery-title text-align-center">
+                <h2>gallery</h2>
+                <h3>Check <span>Our Gallery</span></h3>
+            </div>
+
+            <div class="gallery-photos flex-wrap d-flex flex-column"> -->
+    <!-- image gallery card 1 -->
+    <!-- <div class="gallery-inner pizza-small">
+                    <div class="img-div ">
+                        <img src="./imgs/gallery-section/meal-1.jpg"
+                            alt="picture shows slice of pizza is taken from a whole plate of pizza , the topping is chess and saussage and it looks like pizza topping is some kind of herbs and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Pizza</h2>
+                            <p>Hawaiian pizza with ham and pineapple</p>
+                        </div>
+                    </div>
+                </div> -->
+    <!-- <div class="gallery-inner pizza-large">
+                    <div class="img-div">
+                        <img src="./imgs/gallery-section/meal-4.jpg"
+                            alt="slices of pizza which is flows in air and one slice of pizza is on the table and it looks like pizza topping is some kind of herbs and tomato and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Levitation pizza</h2>
+                            <p>Levitation pizza on black background.</p>
+                        </div>
+                    </div>
+                </div> -->
+    <!-- image gallery card 2 -->
+    <!-- <div class="gallery-inner steak">
+                    <div class="img-div">
+                        <img src="./imgs/gallery-section/meal-2.jpg"
+                            alt=" beef steak is on the fire which is flows in air with some herbs it looks like pizza topping is some kind of herbs and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Beef steaks</h2>
+                            <p class="text-align-center">Tasty beef steaks flying above cast iron grate with fire
+                                flames.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-inner omelette">
+                    <div class="img-div ">
+                        <img src="./imgs/gallery-section/meal-7.jpg"
+                            alt="potato pie which is yellow in color and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Frittata</h2>
+                            <p class="text-align-center">Frittata or potato pie in a ceramic plate</p>
+                        </div>
+                    </div>
+                </div> -->
+    <!-- image gallery  card 3 -->
+    <!-- <div class="gallery-inner burger">
+                    <div class="img-div ">
+                        <img src="./imgs/gallery-section/meal-3.jpg"
+                            alt="a sandwich of burger on table which contains burger , cucamber bukkles and lattes and drops of catchup are put on table beside sandwich and also fries potato is behind the sandwich , and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Burger</h2>
+                            <p>grass fed bison hamburger with chips & beer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-inner fried">
+                    <div class="img-div ">
+                        <img src="./imgs/gallery-section/meal-5.jpg"
+                            alt="two pieces of fried chicken and in the middle there is some herbs and a tomato and lattes are put away in a blur vision from the fried  and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap " />
+                        <div class="overlay gap-5  d-flex justify-content-center align-items-center flex-column">
+                            <h2>Crispy Fried Chicken</h2>
+                            <p class="text-align-center">Golden brown chicken legs with a crunchy coating and juicy
+                                meat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-inner kofta">
+                    <div class="img-div ">
+                        <img src="./imgs/gallery-section/meal-6.jpg"
+                            alt="two pieces of kofta in a white plate with some anion and put above the table  and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                        <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                            <h2>Lyulya kebab</h2>
+                            <p class="text-align-center">
+                                Tender and juicy skewers of ground lamb or beef,
+                                flavored with aromatic spices and herbs
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!------- G A L L E R Y   S E C T I O N   U S I N G   M A S O N R Y------->
+    <section id="gallery" class="our-gallery">
+        <div class="container">
+            <div class="gallery-title text-align-center">
+                <h2>gallery</h2>
+                <h3>Check <span>Our Gallery</span></h3>
+            </div>
+
+            <div class="gallery-cards">
+
+                <div class="img-div burger ">
+                    <img src="./imgs/gallery-section/meal-3.jpg"
+                        alt="a sandwich of burger on table which contains burger , cucamber bukkles and lattes and drops of catchup are put on table beside sandwich and also fries potato is behind the sandwich , and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Burger</h2>
+                        <p>grass fed bison hamburger with chips & beer</p>
+                    </div>
+                </div>
+
+                <div class="img-div fried-chicken ">
+                    <img src="./imgs/gallery-section/meal-5.jpg"
+                        alt="two pieces of fried chicken and in the middle there is some herbs and a tomato and lattes are put away in a blur vision from the fried  and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap " />
+                    <div class="overlay gap-5  d-flex justify-content-center align-items-center flex-column">
+                        <h2>Crispy Fried Chicken</h2>
+                        <p class="text-align-center">Golden brown chicken legs with a crunchy coating and juicy
+                            meat</p>
+                    </div>
+                </div>
+
+                <div class="img-div kofta">
+                    <img src="./imgs/gallery-section/meal-6.jpg"
+                        alt="two pieces of kofta in a white plate with some anion and put above the table  and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Lyulya kebab</h2>
+                        <p class="text-align-center">
+                            Tender and juicy skewers of ground lamb or beef,
+                            flavored with aromatic spices and herbs
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="img-div pizza">
+                    <img src="./imgs/gallery-section/meal-1.jpg"
+                        alt="picture shows slice of pizza is taken from a whole plate of pizza , the topping is chess and saussage and it looks like pizza topping is some kind of herbs and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Pizza</h2>
+                        <p>Hawaiian pizza with ham and pineapple</p>
+                    </div>
+                </div>
+
+                <div class="img-div pizza-slices">
+                    <img src="./imgs/gallery-section/meal-4.jpg"
+                        alt="slices of pizza which is flows in air and one slice of pizza is on the table and it looks like pizza topping is some kind of herbs and tomato and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Levitation pizza</h2>
+                        <p>Levitation pizza on black background.</p>
+                    </div>
+                </div>
+
+
+                <div class="img-div beef">
+                    <img src="./imgs/gallery-section/meal-2.jpg"
+                        alt=" beef steak is on the fire which is flows in air with some herbs it looks like pizza topping is some kind of herbs and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Beef steaks</h2>
+                        <p class="text-align-center">Tasty beef steaks flying above cast iron grate with fire
+                            flames.</p>
+                    </div>
+                </div>
+
+                <div class="img-div potato">
+
+                    <img src="./imgs/gallery-section/meal-7.jpg"
+                        alt="potato pie which is yellow in color and also when you hover on the image there is an overlay layer which contains heading of pizza and paragrap" />
+                    <div class="overlay gap-5 d-flex justify-content-center align-items-center flex-column">
+                        <h2>Frittata</h2>
+                        <p class="text-align-center">Frittata or potato pie in a ceramic plate</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!------- C O N T A C T  U S  S E C T I O N ------->
+        <section id="contact" class="contact_us">
+            <div class="container">
+                <!-- contact us contents -->
+                <div class="contact_us_title text-align-center">
+                    <h2>CONTACT</h2>
+                    <h3>Need Help ? <span>Contact Us</span></h3>
+                </div>
+                <!-- contact us iframe -->
+                <div class="contact_iframe">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3024.323249086428!2d-73.988793!3d40.7109!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown.%20Conference%20Center!5e0!3m2!1sen!2sus!4v1757232506765!5m2!1sen!2sus"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <!-- contact us details -->
+                <div class="contact-details d-flex flex-wrap justify-content-between">
+                    <!-- contact us address -->
+                    <div class="address details d-flex gap-10">
+                        <div class="icon d-flex justify-content-center align-items-center">
+                            <i class="fa-regular fa-map fa-beat-fade "></i>
+                        </div>
+                        <div class="address-content">
+                            <h3>Our Address</h3>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                    </div>
+                    <!-- contact us email -->
+                    <div class="email details  d-flex gap-10">
+                        <div class="icon d-flex justify-content-center align-items-center">
+                            <i class="fa-regular fa-envelope fa-beat-fade"></i>
+                        </div>
+                        <div class="address-content">
+                            <h3>Email Us</h3>
+                            <p>contact@example.com</p>
+                        </div>
+                    </div>
+                    <!-- contact us call -->
+                    <div class="call-us details d-flex gap-10">
+                        <div class="icon d-flex justify-content-center align-items-center">
+                            <i class="fa-regular  fa-solid fa-phone fa-beat-fade"></i>
+                        </div>
+                        <div class="address-content">
+                            <h3>Call Us</h3>
+                            <p>+1 5589 55488 55</p>
+                        </div>
+                    </div>
+                    <!-- contact us hours -->
+                    <div class="hours details d-flex gap-10">
+                        <div class="icon d-flex justify-content-center align-items-center">
+                            <i class="fa-solid fa-share-nodes fa-beat-fade"></i>
+                        </div>
+                        <div class="address-content">
+                            <h3>Opening Hours</h3>
+                            <p>Mon-Sat: 11AM - 23PM; Sunday:Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- form -->
+                <form action="" class="d-flex flex-wrap justify-content-between gap-15">
+                    <input class="input" type="text" name="name" id="name" placeholder="Your Name" />
+                    <input class="input" type="email" name="email" id="email" placeholder="Your Email" />
+                    <input class="subject" type="text" name="subject" id="text" placeholder="Subject" />
+                    <textarea class="textarea" name="textarea" id="textarea" placeholder="Message"></textarea>
+                    <div class="button">
+                        <button type="submit">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!------------- F O O T E R -------------->
+        <footer class="footer">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="social-media-icons d-flex flex-column flex-wrap col-lg-3">
+                        <!-- footer logo -->
+                        <div class="logo d-flex align-items-center gap-10">
+                            <img src="./imgs/footer/favicon.png"
+                                alt="a plate in pink color contains a fork and a knife in both side of the plate">
+                            <a href="#home">
+                                <h1>Mealify</h1>
+                            </a>
+                        </div>
+                        <p>
+                            Mealify is a restaurant
+                            landing page that offers a delicious dining experience to its customers.
+                        </p>
+                        <!-- footer social media icons  -->
+                        <h3 class="text-align-center">Social Media</h3>
+                        <ul class="d-flex justify-content-around">
+                            <li>
+                                <a href="#">
+                                    <i class="fa-brands fa-twitter fa-beat-fade"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fa-brands fa-facebook-f fa-beat-fade"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fa-brands fa-instagram fa-beat-fade"></i>
+                                </a>
+                            </li>
+                            <li>
+
+                                <a href="#">
+                                    <i class="fa-brands fa-linkedin fa-beat-fade"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- footer subscribe  -->
+                    <div class="subscribe d-flex flex-column col-lg-7">
+                        <h3>Subscribe our Newsletter</h3>
+                        <p>
+                            Don't miss out on our latest menu updates and
+                            exclusive offers - join our newsletter today and stay up-to-date with all things
+                            Mealify!
+                        </p>
+                        <div class="footer-input d-flex gap-5">
+                            <input type="email" name="email" id="email" placeholder="Enter Your Email Address" />
+                            <button type="submit">
+                                <i class="fa-solid fa-envelope"></i>
+                                Subscribe
+                            </button>
+                        </div>
+                        <div class="footer-links">
+                            <h3>Quick Links</h3>
+                            <ul class="d-flex flex-wrap">
+                                <li>
+                                    <a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        Menu
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        Promo
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        Contact
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        Testimonial
+                                    </a>
+                                </li>
+                                <li><a href="">
+                                        <i class="fa-solid fa-greater-than"></i>
+                                        Our Partners
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- footer get in touch  -->
+                    <div class="footer-contact col-lg-2">
+                        <h3>Get in Touch</h3>
+                        <ul class="d-flex flex-column flex-wrap">
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>
+                                    A108 Adam Street, New York, NY 535022
+                                </span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>
+                                    contact@example.com
+                                </span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <span>
+                                    +1 5589 55488 55
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script>
+            const toggle = document.getElementById("mode-toggle");
+
+            toggle.addEventListener("change", () => {
+                document.body.classList.toggle("dark");
+            });
+        </script>
+
+</body>
+
+</html>

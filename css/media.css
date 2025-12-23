@@ -1,0 +1,106 @@
+@media screen and (min-width:770px) and (max-width:992px) {
+    section.our-gallery {
+        .container {
+            .gallery-cards {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(12, 1fr);
+                grid-template-areas:
+                    "pizza beef"
+                    "pizza beef"
+                    "burger beef"
+                    "burger beef"
+                    "pizza-slices beef"
+                    "pizza-slices beef"
+                    "pizza-slices fried-chicken"
+                    "pizza-slices fried-chicken"
+                    "pizza-slices kofta"
+                    "potato kofta"
+                    "potato kofta"
+                    "potato .";
+
+                .pizza {
+                    grid-area: pizza;
+                }
+
+                .burger {
+                    grid-area: burger;
+                }
+
+                .potato {
+                    grid-area: potato;
+                }
+
+                .pizza-slices {
+                    grid-area: pizza-slices;
+                }
+
+                .beef {
+                    grid-area: beef;
+                }
+
+                .fried-chicken {
+                    grid-area: fried-chicken;
+                }
+
+                .kofta {
+                    grid-area: kofta;
+                }
+
+            }
+
+        }
+    }
+}
+
+
+@media screen and (max-width:769px) {
+
+    section.our-gallery {
+        .container {
+            .gallery-cards {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+                grid-template-rows: repeat(1, 1fr);
+                grid-template-areas:
+                    "pizza"
+                    "burger"
+                    "pizza-slices"
+                    "potato"
+                    "beef"
+                    "fried-chicken"
+                    "kofta";
+
+                .pizza {
+                    grid-area: pizza;
+                }
+
+                .burger {
+                    grid-area: burger;
+                }
+
+                .potato {
+                    grid-area: potato;
+                }
+
+                .pizza-slices {
+                    grid-area: pizza-slices;
+                }
+
+                .beef {
+                    grid-area: beef;
+                }
+
+                .fried-chicken {
+                    grid-area: fried-chicken;
+                }
+
+                .kofta {
+                    grid-area: kofta;
+                }
+
+            }
+
+        }
+    }
+}
